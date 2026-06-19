@@ -1,5 +1,9 @@
 # Operations Knowledge Copilot
 
+[![ci](https://github.com/schuligan/operations-knowledge-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/schuligan/operations-knowledge-copilot/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![python](https://img.shields.io/badge/python-3.11+-3776AB.svg)](https://www.python.org/)
+
 **Ask your team's runbooks in plain English and get cited answers — with a human-approved write-back loop so the knowledge base improves over time.**
 
 Operations teams bury their know-how in scattered runbooks, FAQs, Slack threads, and email. New on-call engineers re-ask the same questions; tribal knowledge walks out the door when people leave. This is a small, clean-room retrieval-augmented copilot for a fictional **Acme Ops** team that:
