@@ -1,0 +1,4 @@
+# Dev / test dependencies. Tests run fully in MOCK mode (no network, no API key).
+-r requirements.txt
+pytest>=8.0
+ruff>=0.4

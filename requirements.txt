@@ -1,0 +1,17 @@
+# Operations Knowledge Copilot — runtime dependencies
+# Pinned loosely (>=) so a fresh clone resolves current compatible releases.
+
+# Vector store (default backend). Falls back to an in-memory store if absent.
+chromadb>=0.5.0
+
+# Anthropic SDK — only used when ANTHROPIC_API_KEY is set (real LLM mode).
+anthropic>=0.40.0
+
+# Data validation for chunk / citation / audit models.
+pydantic>=2.6
+
+# Nice CLI rendering (tables, panels, diffs).
+rich>=13.7
+
+# --- Dev / test only (install with: pip install -r requirements-dev.txt) ---
+# pytest>=8.0
