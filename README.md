@@ -161,3 +161,7 @@ citation, and human-in-the-loop write-back **patterns**, not production scale �
 the embedder is a deterministic hashing stand-in and the connectors are stubs.
 **All sample data is synthetic**; "Acme Ops", `example.com`, and teammates
 "Alex"/"Jordan" are invented. No real employer, customer, or secret data is used.
+
+## Origin
+
+This is a **clean-room, generic version** of tooling I build and use locally for real operational and process work. The internal originals stay private; this public version is sanitized — synthetic data only, no proprietary logic — and generalized so anyone (including me) can reuse it via [Claude Code](https://claude.com/claude-code). Built and maintained AI-assisted.
