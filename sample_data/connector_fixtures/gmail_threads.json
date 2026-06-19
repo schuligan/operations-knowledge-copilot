@@ -1,0 +1,26 @@
+{
+  "_note": "SYNTHETIC demo fixture for the Gmail connector stub. Not real data, not a real mailbox.",
+  "threads": [
+    {
+      "id": "gml-1001",
+      "subject": "Change freeze: end-of-quarter",
+      "from": "alex@example.com",
+      "ts": "2026-05-10T08:00:00Z",
+      "body": "Heads up team: we are entering a change freeze for the last three business days of the quarter. No production deploys during the freeze. Emergency fixes follow the incident process."
+    },
+    {
+      "id": "gml-1002",
+      "subject": "Access review reminder",
+      "from": "jordan@example.com",
+      "ts": "2026-05-12T11:30:00Z",
+      "body": "Quarterly access review is due. Please confirm standing production access is still limited to the on-call rotation and the platform team. Time-boxed admin grants that have expired should be removed."
+    },
+    {
+      "id": "gml-1003",
+      "subject": "Post-incident review scheduled",
+      "from": "alex@example.com",
+      "ts": "2026-05-15T16:45:00Z",
+      "body": "The blameless review for last week's SEV2 is scheduled. Reminder that SEV1 and SEV2 reviews are mandatory and due within 5 business days, with action items tracked to completion."
+    }
+  ]
+}

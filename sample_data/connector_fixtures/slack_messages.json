@@ -1,0 +1,30 @@
+{
+  "_note": "SYNTHETIC demo fixture for the Slack connector stub. Not real data, not a real workspace.",
+  "channel": "ops-runbooks",
+  "messages": [
+    {
+      "id": "slk-0001",
+      "user": "Alex",
+      "ts": "2026-05-04T10:12:00Z",
+      "text": "Reminder: Friday deploys are discouraged because weekend on-call coverage is thinner. Aim for Mon-Thu."
+    },
+    {
+      "id": "slk-0002",
+      "user": "Jordan",
+      "ts": "2026-05-04T10:15:00Z",
+      "text": "We bumped the canary window to 15 minutes at 5% traffic before rolling forward. Watch error rate and p99 latency."
+    },
+    {
+      "id": "slk-0003",
+      "user": "Alex",
+      "ts": "2026-05-06T14:40:00Z",
+      "text": "If the primary on-call doesn't ack within 10 minutes, the page escalates to secondary automatically."
+    },
+    {
+      "id": "slk-0004",
+      "user": "Jordan",
+      "ts": "2026-05-07T09:02:00Z",
+      "text": "Restore drills now run weekly into a throwaway environment with a row-count check. A backup you've never restored isn't a backup."
+    }
+  ]
+}
